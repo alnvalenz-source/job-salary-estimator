@@ -1,0 +1,21 @@
+{
+  "name": "job-salary-estimator",
+  "owner": {
+    "name": "Alan Valenzuela"
+  },
+  "metadata": {
+    "description": "Claude plugin that estimates the likely salary of any job posting, in any country.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "job-salary-estimator",
+      "source": "./plugins/job-salary-estimator",
+      "description": "Estimate the likely salary of any job posting, in any country, from Glassdoor, Indeed, LinkedIn Salary and local salary sources, and keep a tracker of every position checked.",
+      "version": "0.1.0",
+      "author": { "name": "Alan Valenzuela" },
+      "license": "MIT",
+      "keywords": ["salary", "job search", "glassdoor", "compensation", "career"]
+    }
+  ]
+}

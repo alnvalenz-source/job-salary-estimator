@@ -1,0 +1,10 @@
+{
+  "name": "job-salary-estimator",
+  "version": "0.1.0",
+  "description": "Estimate the likely salary of any job posting, in any country, from Glassdoor, Indeed, LinkedIn Salary and local salary sources, and keep a tracker of every position checked.",
+  "author": {
+    "name": "Alan Valenzuela"
+  },
+  "license": "MIT",
+  "keywords": ["salary", "job search", "glassdoor", "compensation", "career", "linkedin", "negotiation"]
+}
